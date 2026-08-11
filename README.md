@@ -22,4 +22,4 @@ Projeto desenvolvido para praticar Bootstrap, sistema de grid, alinhamento, padd
 
 ## Como executar
 
-Abra o arquivo `index.html` em um navegador.
+
