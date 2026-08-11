@@ -20,6 +20,6 @@ Projeto desenvolvido para praticar Bootstrap, sistema de grid, alinhamento, padd
 - Bootstrap 5.3.3
 - Bootstrap Icons 1.11.3
 
-## Como executar
+
 
 
